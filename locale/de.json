@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin detail live (Beispiel)",
+    "description": "Kopierbares Minimalbeispiel für LEBENDIGE Inhalte auf einer Plugin-Detailseite: Badge, Kopf-Aktion und Live-Sektion auf der eigenen Bundle-Seite (plugins.detail.badge/actions/section), gespeist von eigenen Same-Origin-GET-Routen hinter einem Per-Boot-Token-Handschlag. Null Abhängigkeiten."
+  }
+}

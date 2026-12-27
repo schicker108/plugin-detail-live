@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin detail live (示例)",
+    "description": "插件详情页「活」内容的最小可复制示例:徽章、页头操作和本页面实时区块(plugins.detail.badge/actions/section),数据来自自带的 same-origin GET 路由,并受每次启动的令牌握手保护。零依赖。"
+  }
+}

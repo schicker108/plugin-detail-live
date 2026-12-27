@@ -1,0 +1,36 @@
+{
+  "port": 54068,
+  "foreign_page_marks": {
+    "Live section": false,
+    "Ping host": false,
+    "host ok": false,
+    "host down": false
+  },
+  "own_page_all_three": true,
+  "own_page_marks": {
+    "Live section": true,
+    "Ping host": true,
+    "host ok": true,
+    "host down": false
+  },
+  "action_after_click": {
+    "hits_shown": 10
+  },
+  "section_refresh": {
+    "before": [
+      "5:25:43 PM",
+      "9"
+    ],
+    "after": [
+      "5:25:48 PM",
+      "11"
+    ],
+    "changed": true
+  },
+  "console_errors_total": 2,
+  "console_errors_mentioning_bundle": [],
+  "failed_responses": [
+    "502 GET http://127.0.0.1:54068/openai-credits/status?refresh=1",
+    "502 GET http://127.0.0.1:54068/openai-credits/status?refresh=1"
+  ]
+}

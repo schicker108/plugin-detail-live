@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin detail live (サンプル)",
+    "description": "プラグイン詳細ページ上の「ライブ」コンテンツのコピー可能な最小サンプル: バッジ、ヘッダーアクション、バンドル自身のページのライブセクション (plugins.detail.badge/actions/section) を、起動時トークンハンドシェイクで保護された same-origin GET ルートから取得。依存関係ゼロ。"
+  }
+}

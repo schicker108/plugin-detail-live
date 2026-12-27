@@ -1,0 +1,19 @@
+{
+  "before": [
+    "3:49:51 PM",
+    "11"
+  ],
+  "after": [
+    "3:49:54 PM",
+    "12"
+  ],
+  "changed": true,
+  "console_errors_total": 1,
+  "console_errors_mentioning_bundle": [],
+  "console_errors_all": [
+    "[console.error] Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ],
+  "failed_responses": [
+    "502 GET http://127.0.0.1:54068/openai-credits/status?refresh=1"
+  ]
+}

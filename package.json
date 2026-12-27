@@ -1,0 +1,23 @@
+{
+  "name": "@local/plugin-detail-live",
+  "version": "0.3.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Copyable minimal example of LIVE content on a plugin detail page: badge, head action and a live section on the bundle's own page (plugins.detail.badge/actions/section), fed by its own same-origin GET routes behind a per-boot token handshake. Zero dependencies.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-plugin-manager"]
+    }
+  }
+}

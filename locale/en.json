@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin detail live (example)",
+    "description": "Copyable minimal example of a LIVE section on a plugin detail page: a plugins.detail.section entry shows the Host's server time and refreshes it with a button through the bundle's own same-origin GET route. Use it as the starting point for your own live detail content — see the bundle README for the 10-minute guide.",
+    "detail": "docs/DETAIL.md"
+  }
+}

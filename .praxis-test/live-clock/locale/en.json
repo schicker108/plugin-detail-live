@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Live clock (praxis test)",
+    "description": "Praxistest-Bundle: beweist, dass die 10-Minuten-Anleitung aus dem plugin-detail-live-README funktioniert. Ein plugins.detail.section-Eintrag mit eigener Token-geschuetzter Route."
+  }
+}

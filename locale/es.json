@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin detail live (ejemplo)",
+    "description": "Ejemplo mínimo copiable de contenido VIVO en una página de detalle de plugin: insignia, acción de cabecera y sección en vivo en la página propia del bundle (plugins.detail.badge/actions/section), alimentados por sus propias rutas GET same-origin con un intercambio de token por arranque. Sin dependencias."
+  }
+}

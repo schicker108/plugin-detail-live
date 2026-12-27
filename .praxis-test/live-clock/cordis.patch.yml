@@ -1,0 +1,5 @@
+# Live-section example bundle: client draws the section, host serves one GET route.
+- insert:
+    - id: live-clock
+      name: '@local/live-clock'
+      config: {}

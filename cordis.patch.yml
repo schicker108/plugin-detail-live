@@ -1,0 +1,5 @@
+# Live-section example bundle: client draws the section, host serves one GET route.
+- insert:
+    - id: plugin-detail-live
+      name: '@local/plugin-detail-live'
+      config: {}

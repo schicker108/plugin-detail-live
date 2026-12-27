@@ -1,0 +1,31 @@
+{
+  "port": 54068,
+  "zeile_getroffen": {
+    "nth": 0
+  },
+  "own_detail_phaseA": {
+    "artifacts": {
+      "Live section": true,
+      "Ping host": true,
+      "host ok": true,
+      "host down": false
+    },
+    "source_pfad": false,
+    "detail_fehler_sichtbar": false,
+    "markdown_oder_fehler_ausschnitt": null
+  },
+  "ping_own_routes": {
+    "token_status": 200,
+    "ping_status": 200,
+    "ping_body": {
+      "serverTime": "2026-12-27T15:30:04.996Z",
+      "hits": 3
+    }
+  },
+  "console_errors_noncredits": [
+    "[console.error] Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ],
+  "failed_responses": [
+    "502 GET http://127.0.0.1:54068/openai-credits/status?refresh=1"
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- Text-free sketch (plugin-details rule: no text elements): page header,
+       static markdown block, then the LIVE section with its refresh button. -->
+  <rect width="640" height="300" rx="14" fill="#f4f5f7"/>
+  <!-- page header: icon + title + toggle -->
+  <rect x="32" y="28" width="40" height="40" rx="10" fill="#8a8f98"/>
+  <rect x="86" y="34" width="180" height="14" rx="7" fill="#5b6069"/>
+  <rect x="86" y="56" width="110" height="9" rx="4.5" fill="#a5aab2"/>
+  <rect x="536" y="36" width="56" height="24" rx="12" fill="#34c759"/>
+  <circle cx="579" cy="48" r="9" fill="#ffffff"/>
+  <!-- static markdown area: paragraph lines + feature image placeholder -->
+  <rect x="32" y="92" width="360" height="8" rx="4" fill="#c9ccd2"/>
+  <rect x="32" y="108" width="330" height="8" rx="4" fill="#c9ccd2"/>
+  <rect x="32" y="124" width="345" height="8" rx="4" fill="#c9ccd2"/>
+  <rect x="416" y="92" width="192" height="72" rx="8" fill="#dfe2e7"/>
+  <circle cx="452" cy="116" r="10" fill="#b7bcc4"/>
+  <path d="M432 152 l28 -22 22 16 20 -12 34 26 h-104 z" fill="#b7bcc4"/>
+  <!-- LIVE section: bordered card, value row, button pill with pulse ring -->
+  <rect x="32" y="188" width="576" height="84" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="2.5"/>
+  <rect x="52" y="204" width="150" height="11" rx="5.5" fill="#3b82f6"/>
+  <rect x="52" y="228" width="220" height="9" rx="4.5" fill="#9aa0a8"/>
+  <circle cx="300" cy="232" r="16" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.35"/>
+  <rect x="470" y="220" width="112" height="26" rx="13" fill="#3b82f6"/>
+  <path d="M518 233 a7 7 0 1 1 2.4 -5.4 M521 224.5 l1.4 4.2 -4.3 1" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
