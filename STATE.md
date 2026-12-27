@@ -161,15 +161,27 @@ darüber, weil Messtechnik (Sonden-Skripte) dabei war — die ein Autor durch zw
 Blicke ins GUI ersetzt. Unter Autorblick-Bedingungen: ~10 Minuten plausibel,
 die beiden Guide-Lücken kosten ohne die jetzt eingearbeiteten Hinweise am meisten.
 
-## Vor Veröffentlichung noch offen
+## 2026-12-27 — v0.3.0: Acht Sprachen, Veröffentlichung
 
-1. Kein git-Repo/Remote (die Schwester-Einträge in `publishable-tools.md` enden mit
-   GitHub-URL + Marketplace-Listing; hier fehlt noch `git init` + Push).
-   Entscheidung 2026-12-27: `.praxis-test\` geht **mit** ins Repo (Beweis-Ordner
-   aus dem 10-Minuten-Test, inklusive Sonden-Skripte und results.json).
-2. Nur `locale/en.json` — für lokale Bundles Minimum, für ein Marketplace-Listing
-   wären weitere Sprachen die Regel (dsh-doc: sechs Sprachen first-party).
+- **Locales vollständig:** First-Party-Set am installierten `dsh-client-ui-plugin-manager`
+  abgelesen (nicht auf die Doku verlassen): **de en es fr ja pt ru zh** — gemessen,
+  nicht geraten. `locale/*.json` (meta) + alle acht Dictionaries in `client.js`
+  registriert (EN ist Fallback). Dieses GUI läuft englisch, der Beweis lief daher in
+  EN; die Mechanik pro Sprache ist `ctx.locale`-Eigenleistung.
+- **Re-Verifikation v0.3.0** (`gui_verify2`, neu geladen): Gate aus (alle Marker
+  false), eigene Seite alle drei Artefakte, Action-Click hits=10, Sektion 9→11,
+  keine Bundle-Console-Fehler — nur das bekannte Credits-502.
+- **Praxistest-Bundle deinstalliert** (Auftrag: „wenn nicht mehr gebraucht, weg"):
+  Erster `remove_bundle`-Lauf schlug fehl mit pnpm „Failed to save the manifest file:
+  Access is denied (os error 5)" — ACL und Read-only waren sauber, der node_modules-Link
+  war bereits weg; zweiter Lauf: `applied` in 91 ms.Transient, nicht reparaturbedürftig.
+  Der Beweis-Ordner `.praxis-test\` bleibt auf der Platte und geht **mit ins Repo**.
+- **Veröffentlicht:** `git init -b main` → Commit `6fbd5bd` → **github.com/schicker108/
+  plugin-detail-live** (PUBLIC, Topics `dsh-plugin` + `dsh-bundle`, Stil der
+  Schwester-Repos). Der Push aus der Sandbox heraus scheiterte an Git-Hilfsprozessen
+  (sh.exe „couldn't create signal pipe, Win32 error 5") — mit Erweiterung gepusht,
+  lokale und ferne SHA identisch geprüft.
 
-(Erledigt am selben Tag: badge/actions-Zweitbeispiele — v0.2.0-Abschnitt;
-10-Minuten-Praxistest — Praxistest-Abschnitt, zwei gefundene Lücken sind jetzt
-Teil der Anleitung.)
+Damit sind die beiden offenen Veröffentlichungspunkte (git remote, mehr Locales)
+erledigt. Offen bleibt der macOS/Linux-Run und die Multi-Bundle-`order`-Konkurrenz
+(stehen im README unter „Nicht bewiesen").

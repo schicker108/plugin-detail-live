@@ -82,8 +82,11 @@ ohne/falscher Token 401, gültiger Token 200, gefälschtes `sec-fetch-site: cros
 403. Einziger Console-Lärm in allen Runs war das unrelated 502-Polling des
 `/openai-credits/status`-Widgets (identifiziert, nicht unser Code).
 
-Nicht bewiesen (vor Veröffentlichung zu tun): macOS/Linux-Run, weitere Sprachen der
-Locale, Multi-Bundle-Konkurrenz um `order`-Positionen.
+Nicht bewiesen: macOS/Linux-Run, Multi-Bundle-Konkurrenz um `order`-Positionen.
+Die Locale deckt alle acht First-Party-Sprachen ab (Set am installierten
+`dsh-client-ui-plugin-manager` gemessen: de en es fr ja pt ru zh); erwiesen ist der
+Run in GUI-Sprache — die anderen Dictionaries laufen über `ctx.locale`-Auswahl mit
+EN als Fallback.
 
 ## Dateien
 
