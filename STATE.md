@@ -185,3 +185,28 @@ die beiden Guide-Lücken kosten ohne die jetzt eingearbeiteten Hinweise am meist
 Damit sind die beiden offenen Veröffentlichungspunkte (git remote, mehr Locales)
 erledigt. Offen bleibt der macOS/Linux-Run und die Multi-Bundle-`order`-Konkurrenz
 (stehen im README unter „Nicht bewiesen").
+
+## 2026-12-28 — order-Konkurrenz gemessen; Linux-Run steht aus
+
+- **Testdesign:** zwei Wegwerf-Bundles `@local/order-alpha` (order 10) und
+  `@local/order-beta` (order 90), je drei Slot-Registrierungen, beide gated nur auf
+  die Beispiel-Seite (order 60). Install-Reihenfolge war example → alpha → beta —
+  bei blinder Insertions-Sortierung müsste example überall vorn stehen.
+- **Ergebnis (alle drei Slots, `results-order.json` + `results-order-badge.json`):**
+  badges x: A10 687 < host ok 766 < B90 840; actions x: A10 902 < Ping host 997 <
+  B90 1085; sections y: 536 < 651 < 798. **`order` gewinnt über Bundle-Grenzen
+  hinweg, Install-Reihenfolge irrelevant.** Fremde Seite (local-llm-bench) und die
+  Werber-Eigenseiten bleiben marker-frei — Gate trägt auch dreifach.
+- **Nebenbefund Fetch-Verzögerung:** der Mount-Fetch des Badges brauchte im ersten
+  Messlauf >4 s („not yet", Badge null), Nachlauf: token-Antwort nach 14 s Wandzeit
+  bei sonst sofortiger Route (curl-Messung). Erklärungsannahme: Verbindungs-Pool des
+  Browsers unter Seitenlast. Die stumme Badge-Bauform hat es sang- und klanglos
+  absorbiert — in §4 als Zeitbudget-Hinweis festgehalten; kein Timeout-Code.
+- **Reinigung:** beide Werfer deinstalliert (applied, 912/399 ms), Beispiel-Seite
+  danach regressionsfrei (`own_page_all_three`, Gate zu, keine Bundle-Fehler).
+  Beweismaterial bleibt unter `.praxis-test/order-test/` im Repo.
+- **macOS/Linux-Run:** bleibt offen. Diese Kiste hat weder WSL-Distribution noch
+  Docker (`wsl -l` und `docker` jeweils verneint); ein echter Linux-Beweis braucht
+  eine installierte Distro (z. B. `wsl --install -d Ubuntu`) — Zustimmung des
+  Besitzers vorausgesetzt, dann: Bundle-Code unter echtem Linux-Node laden, Routen
+  über echte Sockets prüfen. Behauptet wird bis dahin nichts.

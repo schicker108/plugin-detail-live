@@ -1,0 +1,62 @@
+{
+  "port": 54068,
+  "head_rects": {
+    "A10 badge": {
+      "x": 687,
+      "y": -118
+    },
+    "host ok": null,
+    "B90 badge": {
+      "x": 766,
+      "y": -118
+    },
+    "A10 action": {
+      "x": 902,
+      "y": -179
+    },
+    "Ping host": {
+      "x": 997,
+      "y": -180
+    },
+    "B90 action": {
+      "x": 1085,
+      "y": -179
+    }
+  },
+  "badge_order_x": [
+    "A10 badge",
+    "B90 badge"
+  ],
+  "action_order_x": [
+    "A10 action",
+    "Ping host",
+    "B90 action"
+  ],
+  "section_rects": {
+    "A10 section": {
+      "x": 395,
+      "y": 536
+    },
+    "Live section": {
+      "x": 395,
+      "y": 651
+    },
+    "B90 section": {
+      "x": 395,
+      "y": 798
+    }
+  },
+  "section_order_y": [
+    "A10 section",
+    "Live section",
+    "B90 section"
+  ],
+  "foreign_page_clean": true,
+  "alpha_own_page_clean": true,
+  "console_errors": [
+    "[error] Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+    "[error] Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+    "[error] Failed to load resource: the server responded with a status of 502 (Bad Gateway)"
+  ],
+  "failed_responses": []
+}

@@ -14,16 +14,16 @@
     "host down": false
   },
   "action_after_click": {
-    "hits_shown": 10
+    "hits_shown": 18
   },
   "section_refresh": {
     "before": [
-      "5:25:43 PM",
-      "9"
+      "1:51:28 AM",
+      "17"
     ],
     "after": [
-      "5:25:48 PM",
-      "11"
+      "1:51:32 AM",
+      "19"
     ],
     "changed": true
   },

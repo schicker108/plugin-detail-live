@@ -1,0 +1,5 @@
+# Order-test competitor (order 10) — client draws, host does nothing.
+- insert:
+    - id: order-alpha
+      name: '@local/order-alpha'
+      config: {}

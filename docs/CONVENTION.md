@@ -108,7 +108,10 @@ window.__ModuleLoader__.load({
         ctx.effect(() => ctx.slots.inject('plugins.detail.section', () => ctx.slots.register({
           name: 'plugins.detail.section',
           id: 'mein-plugin',          // eigener Zellschlüssel; niemals ausgelieferte ids recyceln
-          order: 60,                  // aufsteigend, Default 0
+          order: 60,                  // aufsteigend, Default 0; über Bundle-Grenzen
+                                      //   gemessen: 10/60/90 dreier Bundles landen in
+                                      //   genau dieser DOM-Reihenfolge, unabhängig von
+                                      //   der Install-Reihenfolge (order-test 2026-12-28)
           label: () => translate('sectionTitle'), // Thunk folgt der Locale ohne Re-Registrierung
         }, Scoped)), 'mein-plugin: detail section');
       },
@@ -180,6 +183,11 @@ Zwei Entwurfsregeln, die dieses Bundle vertritt (bewusst entschieden, nicht Zufa
   eine kaputte `meta.detail` wie eine fehlende Route erzeugen **nichts im
   Console-Log** (§5.8, gemessen). Nur der eigenen Fetch merkt Host- oder
   Routenprobleme früh genug, um sie sichtbar zu melden („host down").
+- Zeitbudget realistisch halten: Beim Seitenaufbau teilt sich der eigene Fetch den
+  Verbindungs-Pool mit dem Rest des GUI — im order-Test brauchte ein Token-Fetch
+  **14 s** bei sonst sofortiger Route (curl: Sofortantwort). Genau dafür ist der
+  Badge bis zum Ergebnis stumm und die Sektion zeigt „not yet" statt Spinner oder
+  Zeitlimit — kein Timeout-Code nötig, die Bauform absorbiert das.
 
 ### Token-Handschlag (wenn `sec-fetch-site` allein nicht genügt)
 

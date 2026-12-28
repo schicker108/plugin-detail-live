@@ -1,0 +1,48 @@
+{
+  "badge_seen_after_s": 16.54,
+  "badges": {
+    "A10 badge": {
+      "x": 687,
+      "y": -88
+    },
+    "host ok": {
+      "x": 766,
+      "y": -88
+    },
+    "host down": null,
+    "B90 badge": {
+      "x": 840,
+      "y": -88
+    }
+  },
+  "badge_order_x": [
+    "A10 badge",
+    "host ok",
+    "B90 badge"
+  ],
+  "ping_state": [
+    "Last updated: 1:47:22 AM \u00b7 15 host hits\nRefresh\nB90 section\ncompetitor at order 90\nrpc-demo \u2713 host 00:47:22 \u00b7 up 710m"
+  ],
+  "route_timings": [
+    {
+      "url": "/plugin-rpc/token",
+      "s": 1.04,
+      "status": 200
+    },
+    {
+      "url": "/plugin-detail-live/token",
+      "s": 14.15,
+      "status": 200
+    },
+    {
+      "url": "/plugin-detail-live/ping",
+      "s": 16.53,
+      "status": 200
+    },
+    {
+      "url": "/plugin-detail-live/ping",
+      "s": 16.54,
+      "status": 200
+    }
+  ]
+}

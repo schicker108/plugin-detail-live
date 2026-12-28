@@ -1,0 +1,22 @@
+{
+  "name": "@local/order-beta",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Throwaway multi-bundle order test: three plugins.detail entries with order 90, targeting the plugin-detail-live page.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-plugin-manager"]
+    }
+  }
+}
